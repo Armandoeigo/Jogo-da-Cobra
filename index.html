@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Cobra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Jogo da Cobra</h1>
+        <div class="score-container">
+            <p>Pontuação: <span id="score">0</span></p>
+            <p>Recorde: <span id="high-score">0</span></p>
+        </div>
+        <canvas id="game-board"></canvas>
+        <div class="controls">
+            <button id="start-btn">Iniciar Jogo</button>
+            <button id="restart-btn">Reiniciar</button>
+        </div>
+        <div class="mobile-controls">
+            <button id="up-btn" class="control-btn">↑</button>
+            <div class="horizontal-controls">
+                <button id="left-btn" class="control-btn">←</button>
+                <button id="right-btn" class="control-btn">→</button>
+            </div>
+            <button id="down-btn" class="control-btn">↓</button>
+        </div>
+        <div class="instructions">
+            <h2>Como Jogar</h2>
+            <p class="desktop-only">Use as setas do teclado para mover a cobra.</p>
+            <p class="mobile-only">Use os botões de direção para mover a cobra.</p>
+            <p>Coma a comida para crescer e ganhar pontos.</p>
+            <p>Evite bater nas paredes ou em si mesmo!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
